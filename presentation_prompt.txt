@@ -1,0 +1,55 @@
+Create a Python script that generates a professional PowerPoint (.pptx) presentation about a mobile app project called "Puvana Driver". The script must use the python-pptx library. When run, it should produce a file named "Puvana_Driver_Presentation.pptx" in the same directory.
+
+DESIGN REQUIREMENTS:
+- Slide size: Widescreen (13.333 x 7.5 inches)
+- Color scheme: Dark navy background (#0F0F1A), white text, teal accent (#00A896), gold accent (#F4A261)
+- Use shapes (rectangles, rounded rectangles) for cards and backgrounds
+- Clean, minimal, professional — Apple keynote style
+- Every slide should have a consistent footer with "Puvana Driver — Structured Hydration" in small gray text
+
+SLIDE LAYOUTS (5 slides):
+
+SLIDE 1 — TITLE
+- Full dark background (#0F0F1A)
+- Large bold white text centered: "Puvana Driver"
+- Smaller teal text below: "A mobile solution for water delivery management"
+- A decorative teal line (thin horizontal rule) separating title and subtitle
+- Bottom right: small gold text "Structured Hydration"
+
+SLIDE 2 — WHAT IS PUVANA?
+- Top left: "What is Puvana?" in large white text with a small teal underline bar
+- Below: a white rounded rectangle card containing the text:
+  "Puvana is a water delivery company that supplies homes and businesses with structured hydration. To improve operations, we built a dedicated mobile app for our drivers and a management dashboard for our team."
+- Text inside card is dark, readable font
+- Optional: a subtle water drop icon (Unicode 💧) in teal near the card
+
+SLIDE 3 — THE CHALLENGE
+- Top left: "The Challenge" in large white text with teal underline
+- Two side-by-side rounded rectangle cards, each with:
+  - Left card: "❌" large at top, then bold title "Limited Routes", then text "Drivers could only plan one delivery route per day. If they finished early, they had to wait — they couldn't take on additional deliveries."
+  - Right card: "❌" large at top, then bold title "No Visibility", then text "Managers had no real-time visibility into driver locations or status during working hours."
+- Cards have slightly lighter background than the slide (#1A1A30)
+
+SLIDE 4 — OUR SOLUTION
+- Top left: "Our Solution" in large white text with teal underline
+- Two side-by-side rounded rectangle cards with teal left border (thin vertical bar):
+  - Card 1: "🗺️" icon, bold title "Multiple Routes Per Day", text "Drivers can complete a route and immediately create a new one. No limits, no downtime."
+  - Card 2: "📍" icon, bold title "Live Driver Tracking", text "Drivers tap 'Online' to share their GPS location. Managers can see every driver on a live map in real-time."
+- Cards have dark background (#1A1A30), teal left border
+
+SLIDE 5 — KEY FEATURES
+- Top left: "Key Features" in large white text with teal underline
+- A 2x2 grid of four small rounded rectangle cards, each containing:
+  1. "🗺️" + "Smart Route Planning" (bold) + "The app automatically arranges deliveries in the most efficient order, saving time and fuel."
+  2. "🧭" + "GPS Navigation" (bold) + "Drivers get turn-by-turn directions to each stop, so they never get lost."
+  3. "✅" + "Delivery Confirmation" (bold) + "With one tap, drivers mark a delivery as completed or unresolved."
+  4. "👁️" + "Live Visibility" (bold) + "Managers can see exactly where each driver is, in real time, on a live map."
+
+TECHNICAL:
+- Single Python file
+- Must use python-pptx library
+- Include at the top: a pip install command as a comment: # pip install python-pptx
+- All text must be properly styled (font size, bold, color)
+- The script must run without errors and produce the .pptx file
+- Use slide layouts properly, avoiding placeholder errors
+- Add transitions or simple visual polish where possible

@@ -1,0 +1,5 @@
+- [x] Update Navigation in HomeScreen
+- [x] Implement Navigation in DailyLocationsScreen
+- [x] Update Navigation in ActiveDeliveryScreen
+- [x] Fix Widget Test
+- [x] Verify Changes

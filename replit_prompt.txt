@@ -1,0 +1,104 @@
+Build a single HTML file that is a full-screen animated presentation about a project called "Puvana Driver". The presentation should be visually stunning, use smooth CSS animations (slide-ins, fades, transitions), and be written in very simple language that anyone can understand (no technical jargon).
+
+COLOR PALETTE:
+- Primary: teal (#00A896)
+- Secondary: gold (#F4A261)
+- Dark background: #1A1A2E or similar dark navy
+- Text: white/light on dark sections, dark on light sections
+
+FONTS: Use Google Fonts - "Poppins" for headings, "Inter" for body text.
+
+AUTOPLAY: Each slide should auto-advance every 7 seconds, but also allow clicking arrow buttons or using keyboard arrows to navigate manually.
+
+SLIDE STRUCTURE (10 slides):
+
+SLIDE 1 - TITLE
+- Large animated title: "Puvana Driver"
+- Subtitle: "Making Water Delivery Smarter"
+- A subtle animated water wave or drop icon in the background
+- Company tagline: "Structured Hydration"
+
+SLIDE 2 - WHAT IS PUVANA?
+- Title: "What is Puvana?"
+- Simple explanation: "Puvana is a water delivery company. Our drivers deliver water to homes and businesses every day. We built a mobile app to help drivers organize their deliveries and help managers track everything in real-time."
+- Animated illustration: A simple icon showing a truck/water drop
+
+SLIDE 3 - THE OLD PROBLEM
+- Title: "The Problem"
+- Two simple bullet points with animated entry:
+  1. "🚫 Drivers could only create ONE delivery route per day. If they finished early, they couldn't do more."
+  2. "🚫 Managers had no way to see where drivers were during work hours."
+- Sad face emoji or red X icons
+
+SLIDE 4 - THE SOLUTION OVERVIEW
+- Title: "What We Built"
+- Two big animated cards side by side (or stacked on mobile):
+  Card 1: "🗺️ Multiple Routes" with checkmark
+  Card 2: "📍 Live Tracking" with checkmark
+- Subtitle: "Two simple features that make everything better"
+
+SLIDE 5 - FEATURE 1: MULTIPLE ROUTES
+- Title: "Feature 1: Multiple Routes Per Day"
+- Animated step-by-step flow:
+  Step 1: "📋 Driver plans a route in the morning"
+  Step 2: "🚚 Driver completes all deliveries"
+  Step 3: "✅ Route marked as completed"
+  Step 4: "🔄 Driver can create ANOTHER route right away"
+- Key stat highlight with big number: "No more limits. Drivers can work as much as they need."
+- A "Before vs After" comparison box:
+  Before: "❌ 1 route per day"
+  After: "✅ Unlimited routes per day"
+
+SLIDE 6 - FEATURE 2: LIVE TRACKING
+- Title: "Feature 2: Live Driver Tracking"
+- Simple animated phone mockup concept showing:
+  - Driver has an "Online/Offline" button
+  - When Online → GPS location sent every 15 seconds
+  - Manager can see driver on a map in real-time
+- Key benefits with icons:
+  "👁️ See where drivers are at any moment"
+  "📊 Know who's working and who's not"
+  "💪 Better planning and customer updates"
+
+SLIDE 7 - HOW IT WORKS (WORKFLOW)
+- Title: "How It Works - Simple Flow"
+- Animated horizontal flow with arrows:
+  "Driver opens app" → "Turns ON Online" → "GPS starts sharing" → "Manager sees live location on map"
+  Then below with different color:
+  "Driver plans route" → "Delivers water" → "Route completed" → "Creates new route if needed"
+- All boxes connected with animated arrows
+
+SLIDE 8 - DRIVER APP FEATURES
+- Title: "Driver App Features"
+- Grid of 6 feature cards (animated entry one by one):
+  1. "📍 GPS Navigation" - Turn-by-turn
+  2. "🗺️ Route Planning" - Optimized order
+  3. "✅ Delivery Status" - Mark delivered/not delivered
+  4. "📋 Saved Locations" - Regular customer addresses
+  5. "🔛 Online/Offline" - One tap toggle
+  6. "📊 Route History" - See past deliveries
+
+SLIDE 9 - MANAGER (ADMIN) FEATURES
+- Title: "Manager Dashboard Features"
+- Grid of 4 feature cards:
+  1. "👀 Live Tracking Map" - See drivers in real-time
+  2. "👥 Manage Drivers" - Add, suspend, delete
+  3. "📜 Route History" - See what each driver did
+  4. "🔄 Online Status" - Know who's working now
+
+SLIDE 10 - THANK YOU
+- Title: "Thank You"
+- Subtitle: "Puvana Driver"
+- A simple animated loading/checkmark animation
+- Text: "Questions? Let's discuss!"
+- Project version/info at bottom
+
+TECHNICAL REQUIREMENTS:
+- Single self-contained HTML file (no external dependencies except Google Fonts CDN)
+- All CSS animations should use @keyframes
+- Use CSS custom properties for colors
+- Responsive design (looks good on any screen)
+- Dark theme with teal accents
+- Smooth slide transitions
+- Navigation dots at bottom of each slide
+- Slide counter (e.g., "2 / 10")
