@@ -6,15 +6,24 @@ import '../../core/theme/app_text_styles.dart';
 import '../../core/localization/strings.dart';
 import '../../core/widgets/puvana_button.dart';
 import '../../core/widgets/status_badge.dart';
+import '../../services/directions_service.dart';
 import 'daily_route_provider.dart';
 
 class ActiveDeliveryScreen extends ConsumerWidget {
   const ActiveDeliveryScreen({super.key});
 
+  String _formatDistance(int meters) {
+    if (meters >= 1000) {
+      return '${(meters / 1000).toStringAsFixed(1)} km';
+    }
+    return '$meters m';
+  }
+
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final routeState = ref.watch(dailyRouteProvider);
-    final stop = routeState.route?.currentStop;
+    final route = routeState.route;
+    final stop = route?.currentStop;
 
     if (stop == null) {
       return Scaffold(
@@ -32,35 +41,20 @@ class ActiveDeliveryScreen extends ConsumerWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            StatusBadge(status: stop.status),
-            const SizedBox(height: 16),
-            Text(stop.name, style: AppTextStyles.headlineMedium),
-            const SizedBox(height: 8),
-            Row(
-              children: [
-                const Icon(Icons.location_on_outlined,
-                    size: 18, color: AppColors.textSecondary),
-                const SizedBox(width: 6),
-                Text(
-                  '${stop.lat.toStringAsFixed(6)}, ${stop.lng.toStringAsFixed(6)}',
-                  style: AppTextStyles.bodyMedium,
-                ),
-              ],
-            ),
-            if (stop.etaMinutes != null) ...[
-              const SizedBox(height: 4),
-              Row(
+            Center(
+              child: Column(
                 children: [
-                  const Icon(Icons.timer_outlined,
-                      size: 18, color: AppColors.textSecondary),
-                  const SizedBox(width: 6),
                   Text(
-                    '${stop.etaMinutes} min away',
-                    style: AppTextStyles.bodyMedium,
+                    '${AppStrings.get('stopOf', context)} ${stop.order} ${AppStrings.get('of', context)} ${route!.stops.length}',
+                    style: AppTextStyles.labelSmall,
                   ),
+                  const SizedBox(height: 8),
+                  Text(stop.name, style: AppTextStyles.headlineMedium, textAlign: TextAlign.center),
+                  const SizedBox(height: 8),
+                  StatusBadge(status: stop.status),
                 ],
               ),
-            ],
+            ),
             const SizedBox(height: 32),
             Card(
               margin: EdgeInsets.zero,
@@ -69,16 +63,22 @@ class ActiveDeliveryScreen extends ConsumerWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text('${AppStrings.get('stopOf', context)} #${stop.order}',
-                        style: AppTextStyles.titleMedium),
-                    const Divider(height: 24),
-                    _infoRow(AppStrings.get('status', context), stop.status),
+                    Text(AppStrings.get('delivery', context),
+                        style: AppTextStyles.titleLarge),
+                    const Divider(height: 20),
                     if (stop.distanceMeters != null)
                       _infoRow(AppStrings.get('distance', context),
-                          '${stop.distanceMeters!.toStringAsFixed(0)} m'),
-                    if (stop.arrivedAt != null)
-                      _infoRow(AppStrings.get('arrived', context),
-                          stop.arrivedAt!.toLocal().toString().substring(0, 19)),
+                          _formatDistance(stop.distanceMeters!.toInt())),
+                    if (stop.etaMinutes != null)
+                      _infoRow('ETA',
+                          '${stop.etaMinutes} ${AppStrings.get('min', context)}'),
+                    _infoRow(AppStrings.get('status', context), stop.status),
+                    if (stop.startedAt != null)
+                      _infoRow('Started',
+                          stop.startedAt!.toLocal().toString().substring(0, 19)),
+                    if (stop.completedAt != null)
+                      _infoRow('Completed',
+                          stop.completedAt!.toLocal().toString().substring(0, 19)),
                   ],
                 ),
               ),

@@ -636,6 +636,11 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                           ),
                         ),
                       ),
+                      InkWell(
+                        onTap: () => context.push('/active_delivery'),
+                        child: const Icon(Icons.info_outline,
+                            color: AppColors.success, size: 20),
+                      ),
                     ],
                   ),
                 ),

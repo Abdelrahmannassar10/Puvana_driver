@@ -8,7 +8,7 @@ class RouteStop {
   final String status;
   final int? etaMinutes;
   final double? distanceMeters;
-  final DateTime? arrivedAt;
+  final DateTime? startedAt;
   final DateTime? completedAt;
 
   RouteStop({
@@ -21,7 +21,7 @@ class RouteStop {
     required this.status,
     this.etaMinutes,
     this.distanceMeters,
-    this.arrivedAt,
+    this.startedAt,
     this.completedAt,
   });
 
@@ -36,7 +36,7 @@ class RouteStop {
       status: json['status'] as String,
       etaMinutes: json['etaMinutes'] as int?,
       distanceMeters: (json['distanceMeters'] as num?)?.toDouble(),
-      arrivedAt: json['arrivedAt'] != null ? DateTime.parse(json['arrivedAt'] as String) : null,
+      startedAt: json['startedAt'] != null ? DateTime.parse(json['startedAt'] as String) : null,
       completedAt: json['completedAt'] != null ? DateTime.parse(json['completedAt'] as String) : null,
     );
   }

@@ -8,7 +8,7 @@ class AppStrings {
       'appSubtitle': 'Structured Hydration',
 
       // Login
-      'driverPortal': 'Driver\nPortal',
+      'driverPortal': 'Driver Portal',
       'secureAccess': 'Secure access to your deliveries',
       'workerCode': 'Worker Code',
       'password': 'Password',
@@ -93,7 +93,7 @@ class AppStrings {
       'notDelivered': 'Not Delivered',
 
       // Admin
-      'adminPortal': 'Admin\nPortal',
+      'adminPortal': 'Admin Portal',
       'adminManage': 'Manage drivers and deliveries',
       'driverLogin': 'Driver login',
       'email': 'Email',
@@ -138,7 +138,7 @@ class AppStrings {
       'appSubtitle': 'ترطيب منظم',
 
       // Login
-      'driverPortal': 'بوابة\nالسائق',
+      'driverPortal': 'بوابة السائق',
       'secureAccess': 'دخول آمن إلى توصيلاتك',
       'workerCode': 'رمز العامل',
       'password': 'كلمة المرور',
